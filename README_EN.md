@@ -42,7 +42,7 @@ I build high-performance applications — from no_std microcontroller firmware t
 ### Rust — Expertise
 | Domain | Technologies |
 |---|---|
-| **3D Engine** | wgpu, winit, procedural rendering |
+| **3D Engine** | winit, procedural gen and rendering |
 | **Backend** | Rocket, Actix, tokio, serde |
 | **Desktop** | Tauri v2, Dioxus, eframe/egui |
 | **Embedded** | embedded-hal, no_std, esp-hal, avr-hal |
