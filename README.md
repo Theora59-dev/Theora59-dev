@@ -42,7 +42,7 @@ Je conçois des applications performantes — du firmware no_std pour microcontr
 ### Rust — Expertise
 | Domaine | Technologies |
 |---|---|
-| **Moteur 3D** | wgpu, winit, rendu procédural |
+| **Moteur 3D** | winit, rendu  et génération procédural |
 | **Backend** | Rocket, Actix, tokio, serde |
 | **Desktop** | Tauri v2, Dioxus, eframe/egui |
 | **Embarqué** | embedded-hal, no_std, esp-hal, avr-hal |
